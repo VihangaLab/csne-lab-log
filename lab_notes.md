@@ -1,2 +1,1 @@
-# SLIIT CSNE Lab Log
-week 1: Git workflow refresher.
+# Class Time: 9.00 AM
