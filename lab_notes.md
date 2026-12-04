@@ -1,3 +1,1 @@
-
-# Class Time: 9.00 AM
-
+# Class Time: 2.00 PM
